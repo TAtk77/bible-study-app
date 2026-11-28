@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bible Study</title>
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('theme') ||
+        (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch (e) { document.documentElement.dataset.theme = 'light'; }
+  </script>
+  <link rel="stylesheet" href="styles/books.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div>
+        <p class="eyebrow">Bible Study</p>
+        <h1>Start here</h1>
+        <p class="tagline">Simple tools for finding your way through Scripture.</p>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="grid">
+      <a class="card" data-genre="gospels" href="books.html" style="text-decoration:none">
+        <span class="badge">Explore</span>
+        <h2>Books of the Bible</h2>
+        <p>All 66 books: what each is about, who wrote it, and where to start.</p>
+      </a>
+    </section>
+  </main>
+</body>
+</html>

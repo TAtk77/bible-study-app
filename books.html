@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books of the Bible</title>
+  <!-- Runs before CSS paints so the saved theme never "flashes" the wrong colors -->
+  <script>
+    try {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+    } catch (e) {
+      document.documentElement.dataset.theme = 'light';
+    }
+  </script>
+  <link rel="stylesheet" href="styles/books.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div>
+        <p class="eyebrow">Bible Study</p>
+        <h1>Books of the Bible</h1>
+        <p class="tagline">66 books, one library. Find your way in.</p>
+      </div>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <span class="icon-sun" aria-hidden="true">☀</span>
+        <span class="icon-moon" aria-hidden="true">☾</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="controls" aria-label="Search and filters">
+      <input id="search" type="search" placeholder="Search books, themes, authors…" aria-label="Search books">
+
+      <div class="segmented" role="group" aria-label="Testament">
+        <button type="button" class="seg active" data-testament="All">All</button>
+        <button type="button" class="seg" data-testament="Old">Old Testament</button>
+        <button type="button" class="seg" data-testament="New">New Testament</button>
+      </div>
+
+      <div id="genreChips" class="chips" role="group" aria-label="Genre"></div>
+
+      <p id="stats" class="stats" aria-live="polite"></p>
+    </section>
+
+    <section id="grid" class="grid" aria-label="Books"></section>
+    <p id="empty" class="empty" hidden>No books match that search. Try a different word.</p>
+
+    <p class="footnote">Authors and dates are traditional or approximate. Scholars debate many of them.</p>
+  </main>
+
+  <dialog id="detail" class="detail">
+    <article>
+      <button class="close" type="button" aria-label="Close">×</button>
+      <p class="detail-meta" id="dMeta"></p>
+      <h2 id="dName"></h2>
+      <p id="dSummary"></p>
+      <dl class="facts">
+        <div><dt>Author</dt><dd id="dAuthor"></dd></div>
+        <div><dt>Written</dt><dd id="dDate"></dd></div>
+        <div><dt>Chapters</dt><dd id="dChapters"></dd></div>
+        <div><dt>Key verse</dt><dd id="dVerse"></dd></div>
+      </dl>
+      <div class="start-here">
+        <h3>Start here</h3>
+        <p id="dStart"></p>
+      </div>
+      <ul class="themes" id="dThemes"></ul>
+    </article>
+  </dialog>
+
+  <script src="scripts/books.js"></script>
+</body>
+</html>
