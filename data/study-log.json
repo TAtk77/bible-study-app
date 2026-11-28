@@ -29,5 +29,130 @@
     "people": ["Naomi", "Elimelech", "Mahlon", "Chilion", "Orpah", "Ruth", "Boaz"],
     "relatedEvents": ["The time of the judges", "Ruth and Boaz"],
     "notes": "Open by asking the group about a time someone stuck with them when they didn't have to. Read chapter 1 aloud together; chapter 2 can be read beforehand."
+  },
+  {
+    "id": "genesis-6-9",
+    "title": "Grace in the Flood",
+    "date": "2026-12-06",
+    "passage": "Genesis 6–9",
+    "book": "Genesis",
+    "summary": "The world fills with violence and God grieves. One man finds grace, builds an ark in faith, and steps off it into a fresh start sealed with a promise in the sky.",
+    "quickFacts": [
+      "\"Noah found grace in the eyes of the LORD\" (6:8) is the first time the word \"grace\" appears in the King James Bible.",
+      "The ark was 300 by 50 by 30 cubits (6:15), roughly 450 feet long, 75 feet wide, and 45 feet tall. That's about one and a half football fields long.",
+      "Noah took clean animals by sevens, not just in pairs (7:2–3). The extras were needed for sacrifice and food afterward.",
+      "It rained 40 days and nights (7:12), but Noah's family was on the ark for a little over a year (compare 7:11 with 8:14).",
+      "The ark came to rest on \"the mountains of Ararat\" (8:4), a mountain range, not necessarily the single peak that carries that name today.",
+      "Noah sent out a raven, then a dove three times. The dove returned with an olive leaf, which is where the olive branch as a symbol of peace comes from (8:6–12).",
+      "The rainbow covenant is made with \"every living creature,\" not just people (9:12–16).",
+      "Jesus compared His return to \"the days of Noe\" (Matthew 24:37–39), and Peter notes that eight people were saved (1 Peter 3:20)."
+    ],
+    "keyVerses": [
+      { "ref": "Genesis 6:8", "translation": "KJV", "text": "But Noah found grace in the eyes of the LORD." },
+      { "ref": "Genesis 9:13", "translation": "KJV", "text": "I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth." }
+    ],
+    "questions": [
+      "Genesis 6:6 says God was grieved in His heart. What does that tell us about how God feels about sin?",
+      "Noah \"found grace\" before he built anything. Which comes first in our lives: God's grace or our obedience?",
+      "Noah worked on the ark for years with no rain in sight. What is God asking you to keep doing faithfully, even when you can't see the result yet?",
+      "The first thing Noah did off the ark was worship (8:20). What would it look like to start your fresh starts with worship?"
+    ],
+    "people": ["Noah", "Shem", "Ham", "Japheth"],
+    "relatedEvents": ["The Fall", "The Flood", "Tower of Babel"],
+    "notes": "Kids and adults alike know the cartoon version. Ask the group what surprised them in the actual text compared with the Sunday school story. This pairs well with the Matthew 24 study."
+  },
+  {
+    "id": "jonah-1-4",
+    "title": "Running From Mercy",
+    "date": "2026-12-13",
+    "passage": "Jonah 1–4",
+    "book": "Jonah",
+    "summary": "God sends a prophet to his enemies. He runs the other way, ends up inside a great fish, finally obeys — and then sulks when God shows mercy.",
+    "quickFacts": [
+      "The Hebrew says \"great fish\" (1:17), not specifically a whale. The KJV uses \"whale\" when Jesus refers to it in Matthew 12:40; the Greek word there means a large sea creature.",
+      "Jonah was a real prophet mentioned in 2 Kings 14:25, from the town of Gath-hepher, serving during the reign of Jeroboam II.",
+      "Nineveh was east, in Assyria. Tarshish, where Jonah headed, was far to the west, likely in Spain. He tried to go as far the opposite way as he could.",
+      "Assyria was famous for its brutality and later conquered Israel (722 BC). That helps explain why Jonah didn't want them saved.",
+      "Jonah's entire sermon is eight words in English (3:4), about five in Hebrew, and the whole city repented.",
+      "Even the animals of Nineveh were covered in sackcloth and fasted (3:7–8).",
+      "Chapter 2 is a psalm Jonah prays from inside the fish.",
+      "The book ends with God asking Jonah a question (4:11), and we never hear Jonah's answer.",
+      "Jesus called His coming death and resurrection \"the sign of the prophet Jonas\" (Matthew 12:39–41)."
+    ],
+    "keyVerses": [
+      { "ref": "Jonah 2:9", "translation": "KJV", "text": "But I will sacrifice unto thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the LORD." },
+      { "ref": "Jonah 4:2", "translation": "KJV", "text": "And he prayed unto the LORD, and said, I pray thee, O LORD, was not this my saying, when I was yet in my country? Therefore I fled before unto Tarshish: for I knew that thou art a gracious God, and merciful, slow to anger, and of great kindness, and repentest thee of the evil." }
+    ],
+    "questions": [
+      "Jonah didn't run because he was afraid. In 4:2 he says why he ran. What was the real reason?",
+      "The pagan sailors acted more godly than the prophet (1:13–16). Where have you seen \"outsiders\" show more faith or kindness than believers?",
+      "Is there a person or group you'd secretly rather God not show mercy to?",
+      "God ends with a question. How would you answer it if you were Jonah?"
+    ],
+    "people": ["Jonah", "The sailors", "The ship's captain", "The king of Nineveh"],
+    "relatedEvents": ["Jonah goes to Nineveh", "Israel falls to Assyria"],
+    "notes": "The fish is the famous part, but the real story is chapter 4. Save plenty of time for it. All four chapters read aloud take about 10 minutes."
+  },
+  {
+    "id": "proverbs-3",
+    "title": "Trust, Don't Lean",
+    "date": "2026-12-20",
+    "passage": "Proverbs 3",
+    "book": "Proverbs",
+    "summary": "A father's advice to his son: hold on to kindness and truth, trust God with your whole heart, honor Him with what you have, and don't despise His correction.",
+    "quickFacts": [
+      "Most of Proverbs is credited to Solomon (1:1), but it also includes sayings from Agur (chapter 30) and King Lemuel (chapter 31). Hezekiah's scribes copied out a later section (25:1).",
+      "Solomon spoke 3,000 proverbs (1 Kings 4:32). Only a few hundred made it into this book.",
+      "Proverbs are wise principles about how life generally works, not guaranteed promises for every situation.",
+      "Chapter 3 is written as a parent teaching a child; it begins \"My son\" (3:1).",
+      "In Hebrew thinking, the \"heart\" means your whole inner self: mind, will, and emotions, not just feelings.",
+      "Proverbs 3:11–12 is quoted in Hebrews 12:5–6, and verse 34 is quoted (from the Greek translation) in James 4:6 and 1 Peter 5:5.",
+      "Proverbs has 31 chapters, so many people read the chapter matching each day of the month."
+    ],
+    "keyVerses": [
+      { "ref": "Proverbs 3:5–6", "translation": "KJV", "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths." },
+      { "ref": "Proverbs 3:11–12", "translation": "KJV", "text": "My son, despise not the chastening of the LORD; neither be weary of his correction: For whom the LORD loveth he correcteth; even as a father the son in whom he delighteth." }
+    ],
+    "questions": [
+      "What does \"lean not unto thine own understanding\" look like in a real decision you're facing?",
+      "Verse 6 says \"in all thy ways.\" Which areas of life are easiest to hand to God, and which are hardest?",
+      "Verses 9–10 talk about honoring God with your \"substance\" and \"firstfruits.\" What does giving God the first, not the leftovers, look like today?",
+      "Why do you think God's correction is described as a sign of love (3:12)?"
+    ],
+    "people": ["Solomon"],
+    "relatedEvents": ["Solomon becomes king"],
+    "notes": "A good one for newcomers. Have everyone pick one verse from the chapter that stood out to them and share why."
+  },
+  {
+    "id": "matthew-24",
+    "title": "Watch and Be Ready",
+    "date": "2026-12-27",
+    "passage": "Matthew 24",
+    "book": "Matthew",
+    "summary": "Leaving the temple, Jesus predicts its destruction. On the Mount of Olives His disciples ask when, and He answers with warnings, signs, and one clear instruction: be ready.",
+    "quickFacts": [
+      "This chapter is called the Olivet Discourse because Jesus taught it on the Mount of Olives (24:3), during the last week before His crucifixion.",
+      "It begins with the disciples admiring the temple. Jesus says not one stone will be left on another (24:2). Rome destroyed the temple in AD 70.",
+      "The disciples ask when this will happen and what the sign of His coming and the end of the age will be (24:3). Much of the chapter answers more than one question at once.",
+      "The same teaching appears in Mark 13 and Luke 21.",
+      "Christians read this chapter in different ways. Some see much of it fulfilled in AD 70, others see it as mostly about the future, and many see both.",
+      "\"The abomination of desolation\" (24:15) is a phrase Jesus quotes from Daniel (9:27; 11:31; 12:11).",
+      "Jesus says no one knows the day or hour (24:36), and compares His coming to the days of Noah, when life went on as normal until the flood came (24:37–39).",
+      "The discourse continues into chapter 25 with three parables about readiness: the ten virgins, the talents, and the sheep and goats."
+    ],
+    "keyVerses": [
+      { "ref": "Matthew 24:35", "translation": "KJV", "text": "Heaven and earth shall pass away, but my words shall not pass away." },
+      { "ref": "Matthew 24:36", "translation": "KJV", "text": "But of that day and hour knoweth no man, no, not the angels of heaven, but my Father only." },
+      { "ref": "Matthew 24:42", "translation": "KJV", "text": "Watch therefore: for ye know not what hour your Lord doth come." }
+    ],
+    "questions": [
+      "Jesus' first words in answer are \"Take heed that no man deceive you\" (24:4). Why might deception be the first danger He mentions?",
+      "If no one knows the day or hour, why do you think Jesus gave signs at all?",
+      "In Noah's day people were eating, drinking, and marrying, all normal things (24:38). How can normal life make us spiritually sleepy?",
+      "What does \"being ready\" look like on an ordinary Tuesday?"
+    ],
+    "people": ["Jesus", "The disciples"],
+    "relatedEvents": ["Crucifixion & resurrection", "The temple destroyed"],
+    "notes": "This chapter can spark strong opinions about the end times. Try to keep the focus on Jesus' main point, readiness, rather than settling every interpretation. Pairs well with the Genesis flood study (24:37–39)."
   }
 ]

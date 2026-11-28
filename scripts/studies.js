@@ -139,10 +139,11 @@ function renderStudy(study, books, timeline) {
   }
   showBlock('bookBlock', !!book);
 
-  // Where this fits (pulled from timeline.json): named events + any event from the same book
+  // Where this fits (pulled from timeline.json):
+  // use the events listed in relatedEvents; if none are listed, use every event from the same book
   const wanted = new Set(study.relatedEvents || []);
   const events = timeline.events
-    .filter(ev => wanted.has(ev.title) || (study.book && ev.book === study.book))
+    .filter(ev => wanted.size ? wanted.has(ev.title) : (study.book && ev.book === study.book))
     .sort((a, b) => a.year - b.year);
   const eraName = (id) => (timeline.eras.find(e => e.id === id) || {}).name || '';
   $('sTimeline').replaceChildren(...events.map(ev => {
