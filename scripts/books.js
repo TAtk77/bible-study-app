@@ -45,6 +45,15 @@ async function init() {
   }
   buildGenreChips();
   render();
+  openFromLink();
+}
+
+// If the URL looks like books.html?book=Genesis, open that book's popup
+function openFromLink() {
+  const name = new URLSearchParams(location.search).get('book');
+  if (!name) return;
+  const book = state.books.find(b => b.name.toLowerCase() === name.toLowerCase());
+  if (book) openDetail(book);
 }
 
 // ===== Genre chips (built from the data, so new genres appear automatically) =====

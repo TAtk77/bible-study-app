@@ -1,0 +1,84 @@
+/* Timeline layout. Colors come from the theme tokens in books.css. */
+
+.eyebrow a { color: inherit; text-decoration: none; }
+.eyebrow a:hover { text-decoration: underline; }
+
+/* Era color hooks (reuse the genre palette) */
+[data-color="law"]      { --era: var(--g-law); }
+[data-color="history"]  { --era: var(--g-history); }
+[data-color="poetry"]   { --era: var(--g-poetry); }
+[data-color="major"]    { --era: var(--g-major); }
+[data-color="minor"]    { --era: var(--g-minor); }
+[data-color="gospels"]  { --era: var(--g-gospels); }
+[data-color="pauline"]  { --era: var(--g-pauline); }
+[data-color="general"]  { --era: var(--g-general); }
+[data-color="prophecy"] { --era: var(--g-prophecy); }
+
+.chip.active[data-color] { background: var(--era); border-color: var(--era); color: var(--bg); }
+
+/* ===== Era sections ===== */
+.era { margin-bottom: 2rem; }
+
+.era-header {
+  position: sticky; top: 0; z-index: 2;
+  background: var(--bg);
+  padding: .6rem 0 .5rem;
+  border-bottom: 2px solid var(--era);
+  margin-bottom: 1rem;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .75rem;
+}
+.era-header h2 { margin: 0; font-size: 1.35rem; color: var(--era); }
+.era-span { font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.era-blurb { flex-basis: 100%; margin: 0; font-size: .9rem; color: var(--muted); }
+
+/* ===== The rail + events ===== */
+.events {
+  list-style: none; margin: 0; padding: 0 0 0 1.75rem;
+  position: relative;
+}
+.events::before {          /* the vertical line */
+  content: ""; position: absolute; left: .45rem; top: .4rem; bottom: .4rem;
+  width: 2px; background: var(--border);
+}
+
+.event { position: relative; margin-bottom: .9rem; }
+.event::before {           /* the dot on the line */
+  content: ""; position: absolute; left: -1.62rem; top: 1.15rem;
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--surface); border: 3px solid var(--era);
+}
+
+.event-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: .9rem 1.1rem; box-shadow: var(--shadow);
+}
+.event-date {
+  display: inline-block; font-size: .75rem; font-weight: 600; letter-spacing: .04em;
+  color: var(--era); text-transform: uppercase; font-variant-numeric: tabular-nums;
+}
+.event-card h3 { margin: .15rem 0 .35rem; font-size: 1.15rem; }
+.event-card p { margin: 0; color: var(--muted); font-size: .94rem; }
+
+.event-foot {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem;
+  margin-top: .7rem; font-size: .82rem;
+}
+.ref { font-weight: 600; color: var(--text); }
+.book-link { color: var(--accent); text-decoration: none; font-weight: 600; }
+.book-link:hover { text-decoration: underline; }
+.people { display: flex; flex-wrap: wrap; gap: .3rem; }
+.people span {
+  padding: .1rem .55rem; border-radius: 999px;
+  border: 1px solid var(--border); color: var(--muted); font-size: .78rem;
+}
+
+/* Wider screens: dates sit in a left column */
+@media (min-width: 760px) {
+  .events { padding-left: 9.5rem; }
+  .events::before { left: 8.2rem; }
+  .event::before { left: -1.62rem; }
+  .event-date {
+    position: absolute; left: -9.5rem; top: 1rem; width: 7rem; text-align: right;
+  }
+  .event-card h3 { margin-top: 0; }
+}

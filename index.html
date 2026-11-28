@@ -20,6 +20,10 @@
         <h1>Start here</h1>
         <p class="tagline">Simple tools for finding your way through Scripture.</p>
       </div>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme">
+        <span class="icon-sun" aria-hidden="true">☀</span>
+        <span class="icon-moon" aria-hidden="true">☾</span>
+      </button>
     </div>
   </header>
   <main>
@@ -29,7 +33,19 @@
         <h2>Books of the Bible</h2>
         <p>All 66 books: what each is about, who wrote it, and where to start.</p>
       </a>
+      <a class="card" data-genre="major-prophets" href="timeline.html" style="text-decoration:none">
+        <span class="badge">Explore</span>
+        <h2>Biblical Timeline</h2>
+        <p>The big story in order, from creation to the early church, era by era.</p>
+      </a>
     </section>
   </main>
+  <script>
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    });
+  </script>
 </body>
 </html>
